@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local config with API keys and private proxy lists/results
+config.json
+proxies.txt
+good_proxies.txt
+Already*Proxy*.txt
+results.csv
+*.log
